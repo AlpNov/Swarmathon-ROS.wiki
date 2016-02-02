@@ -41,7 +41,7 @@ Result of this:
 
 #### 3. Git Repo status check
 
-I executed some command to check the status of the repository:
+I executed some commands to check the status of the repository:
 ![Git status](images/status.png)
 
 * `mv Swarmathon-UH rover_workspace` renamed `Swarmathon-UH` to `rover_workspace`, because the Swarmathon code requires it
@@ -52,4 +52,5 @@ I executed some command to check the status of the repository:
     * How updated am I compared to `origin/master` (the master branch of my repository)
     * Which files are staged for commits, which are not
     * And many more, we'll use `git status` to check the status of our repository after every major changes (commit code change, sync code, pull request, etc...).
-* `git remote -v`, this show all the remote repository that this local repository can link to. You can add and remove remote repository as needed. For example, later on we'll add the <https://github.com/BCLab-UNM/Swarmathon-UH> repository as `upstream` so we can make sure our code is the most up to date while we make our changes.
+* `git remote -v`, this show all the remote repository that this local repository can link to. We have one remote `origin` and it uses the same URL `https://github.com/AlpNov/Swarmathon-UH` for both fetching (updating from the remote) and pushing (updating to the remote) changes.
+* You can add and remove remote repository as needed. For example, later on we'll add the <https://github.com/BCLab-UNM/Swarmathon-UH> repository as `upstream` so we can make sure our code is the most up to date while we make our changes.
