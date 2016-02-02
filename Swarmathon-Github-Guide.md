@@ -8,4 +8,5 @@ You should have been added as a read-only collaborator to the [Swarmathon-UH](ht
 
 You should fork this repository, as a test bed for github actions. For the actual competition we'll use a different model where the team leaders will fork the repository and add team members as collaborators.
 
-To fork the repository, click on the fork button
+To fork the repository, click on the fork button:
+![Fork button](images/fork.png)
