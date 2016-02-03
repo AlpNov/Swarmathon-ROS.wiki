@@ -26,6 +26,8 @@ I favor the command line for this, mostly because there's no GitHub GUI applicat
 To get the clone URL, use the URL in the address in the address bar of the browser (Note that the address here say `github.com/AlpNov/Swarmathon-UH`, you're clone from the forked repository, not the main repository:
 ![Clone URL](images/clone_url.png)
 
+**Note**: You will need to enter your GitHub username and password, since this is a private repository, not anybody can clone it.
+
 Command line:
 ![Clone Command line](images/clone_progress.png)
 
